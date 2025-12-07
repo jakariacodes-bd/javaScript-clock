@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(150ab493-047f-42e2-8bdd-a20ece3d5c79.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    object-fit: cover;
+}
+
+
+.MyWatch {
+    width: 350px;
+    height: 140px;
+    border: 1px solid white;
+    letter-spacing: 1px;
+    background-color: aquamarine;
+    padding: 20px;
+    background-clip: border-box;
+    border-radius: 10px;
+    background-image: url(ai-generated-woman-in-pilots-uniform-posing-for-picture-free-photo.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    -webkit-box-shadow: inset 0px 0px 100px 3px rgba(66, 68, 90, 1);
+-moz-box-shadow: inset 0px 0px 100px 3px rgba(66, 68, 90, 1);
+box-shadow: inset 0px 0px 100px 3px rgba(66, 68, 90, 1);
+}
+
+.hour {
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 45px;
+    padding: 0px 5px 0px 0px;
+}
+
+.minute {
+    color: #ffffff;
+    font-weight: 900;
+    font-size: 45px;
+}
+
+.date {
+    line-height: 30px;
+    font-weight: 600;
+    font-size: 20px;
+    color: #ffffff;
+}
